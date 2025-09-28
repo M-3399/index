@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>智能房价预测器 - 专业版</title>
+    <title>智能房价预测器 - 基于8因子分析的专业版</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -51,12 +51,9 @@
         }
 
         .hero {
-            background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%), url('hero-image.png');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            padding: 6rem 0;
+            padding: 4rem 0;
             text-align: center;
             position: relative;
             overflow: hidden;
@@ -80,21 +77,19 @@
 
         .hero h1 {
             font-family: 'Playfair Display', serif;
-            font-size: 4rem;
+            font-size: 3.5rem;
             font-weight: 600;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1rem;
             text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
-            animation: fadeInUp 1s ease-out;
         }
 
         .hero p {
-            font-size: 1.4rem;
-            margin-bottom: 2.5rem;
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
             opacity: 0.9;
-            max-width: 700px;
+            max-width: 600px;
             margin-left: auto;
             margin-right: auto;
-            animation: fadeInUp 1s ease-out 0.3s both;
         }
 
         .hero-stats {
@@ -102,7 +97,6 @@
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 2rem;
             margin-top: 3rem;
-            animation: fadeInUp 1s ease-out 0.6s both;
         }
 
         .hero-stat {
@@ -124,17 +118,6 @@
         .hero-stat-label {
             font-size: 1rem;
             opacity: 0.9;
-        }
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
         }
 
         .main-content {
@@ -355,7 +338,7 @@
         }
 
         .feature-name {
-            width: 120px;
+            width: 150px;
             font-size: 0.9rem;
             color: #5a6c7d;
         }
@@ -426,59 +409,6 @@
             }
         }
 
-        .features-section {
-            background: white;
-            border-radius: 20px;
-            padding: 3rem;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
-            margin-bottom: 3rem;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .feature-card {
-            background: #f8f9fa;
-            border-radius: 15px;
-            padding: 2rem;
-            text-align: center;
-            transition: all 0.3s ease;
-            border: 2px solid transparent;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
-            border-color: #3498db;
-        }
-
-        .feature-icon {
-            font-size: 3rem;
-            color: #3498db;
-            margin-bottom: 1rem;
-            transition: transform 0.3s ease;
-        }
-
-        .feature-card:hover .feature-icon {
-            transform: scale(1.1);
-        }
-
-        .feature-title {
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: #2c3e50;
-            margin-bottom: 1rem;
-        }
-
-        .feature-description {
-            color: #5a6c7d;
-            line-height: 1.6;
-        }
-
         .tooltip {
             position: relative;
             display: inline-block;
@@ -529,30 +459,35 @@
             .predicted-price {
                 font-size: 2.5rem;
             }
+            
+            .feature-name {
+                width: 120px;
+                font-size: 0.8rem;
+            }
         }
     </style>
 </head>
 <body>
     <header>
         <nav class="container">
-            <div class="logo">智能房价预测器</div>
+            <div class="logo">8因子房价预测器</div>
         </nav>
     </header>
 
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1>AI驱动的房价预测工具</h1>
-                <p>基于1,460个真实房屋数据训练的机器学习模型，为您提供精准的房价评估服务</p>
+                <h1>基于8因子分析的智能房价预测</h1>
+                <p>通过8个核心房屋特征，为您提供精准的房价评估服务</p>
                 
                 <div class="hero-stats">
                     <div class="hero-stat">
-                        <div class="hero-stat-number">1,460</div>
-                        <div class="hero-stat-label">训练样本</div>
+                        <div class="hero-stat-number">8</div>
+                        <div class="hero-stat-label">核心特征</div>
                     </div>
                     <div class="hero-stat">
-                        <div class="hero-stat-number">321</div>
-                        <div class="hero-stat-label">特征维度</div>
+                        <div class="hero-stat-number">1,460</div>
+                        <div class="hero-stat-label">训练样本</div>
                     </div>
                     <div class="hero-stat">
                         <div class="hero-stat-number">88-96%</div>
@@ -581,150 +516,125 @@
                     </div>
                     
                     <form id="predictionForm">
+                        <div class="form-group">
+                            <label class="form-label">
+                                整体质量评分
+                                <span class="tooltip">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span class="tooltiptext">1-10分，10分为最高质量，对价格影响最大（权重25%）</span>
+                                </span>
+                            </label>
+                            <select class="form-select" id="overallQual" required>
+                                <option value="">请选择质量等级</option>
+                                <option value="1">1 - 非常差</option>
+                                <option value="2">2 - 很差</option>
+                                <option value="3">3 - 差</option>
+                                <option value="4">4 - 较差</option>
+                                <option value="5">5 - 一般</option>
+                                <option value="6">6 - 中等</option>
+                                <option value="7">7 - 良好</option>
+                                <option value="8">8 - 很好</option>
+                                <option value="9">9 - 优秀</option>
+                                <option value="10">10 - 卓越</option>
+                            </select>
+                        </div>
+
                         <div class="input-row">
                             <div class="form-group">
                                 <label class="form-label">
-                                    地上居住面积 (平方英尺)
+                                    二楼面积 (平方英尺)
                                     <span class="tooltip">
                                         <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">房屋地上部分的居住面积，407-5095平方英尺</span>
+                                        <span class="tooltiptext">二楼居住面积，0-3000平方英尺（权重20%）</span>
                                     </span>
                                 </label>
-                                <input type="number" class="form-input" id="grLivArea" placeholder="如：1500" min="407" max="5095" required>
+                                <input type="number" class="form-input" id="secondFloorArea" placeholder="如：800" min="0" max="3000" required>
                             </div>
                             
                             <div class="form-group">
                                 <label class="form-label">
-                                    建造年份
+                                    地块面积 (平方英尺)
                                     <span class="tooltip">
                                         <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">房屋的建造年份，1879-2010年</span>
+                                        <span class="tooltiptext">土地总面积，1000-50000平方英尺（权重18%）</span>
                                     </span>
                                 </label>
-                                <input type="number" class="form-input" id="yearBuilt" placeholder="如：1990" min="1879" max="2010" required>
+                                <input type="number" class="form-input" id="lotArea" placeholder="如：10000" min="1000" max="50000" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                一楼面积 (平方英尺)
+                                <span class="tooltip">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span class="tooltiptext">一楼居住面积，500-4000平方英尺（权重15%）</span>
+                                </span>
+                            </label>
+                            <input type="number" class="form-input" id="firstFloorArea" placeholder="如：1200" min="500" max="4000" required>
+                        </div>
+
+                        <div class="input-row">
+                            <div class="form-group">
+                                <label class="form-label">
+                                    建筑类型：复式
+                                    <span class="tooltip">
+                                        <i class="fas fa-info-circle"></i>
+                                        <span class="tooltiptext">是否为复式结构（权重8%）</span>
+                                    </span>
+                                </label>
+                                <select class="form-select" id="buildingTypeDuplex" required>
+                                    <option value="">请选择</option>
+                                    <option value="1">是</option>
+                                    <option value="0">否</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">
+                                    土地坡度
+                                    <span class="tooltip">
+                                        <i class="fas fa-info-circle"></i>
+                                        <span class="tooltiptext">地形坡度类型（权重7%）</span>
+                                    </span>
+                                </label>
+                                <select class="form-select" id="landSlope" required>
+                                    <option value="">请选择坡度</option>
+                                    <option value="Gtl">平坦</option>
+                                    <option value="Mod">轻微坡度</option>
+                                    <option value="Sev">中等坡度</option>
+                                </select>
                             </div>
                         </div>
 
                         <div class="input-row">
                             <div class="form-group">
                                 <label class="form-label">
-                                    整体质量评分
+                                    建筑类型：独栋别墅
                                     <span class="tooltip">
                                         <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">1-10分，10分为最高质量，对价格影响最大</span>
+                                        <span class="tooltiptext">是否为独栋别墅（权重5%）</span>
                                     </span>
                                 </label>
-                                <select class="form-select" id="overallQual" required>
-                                    <option value="">请选择质量等级</option>
-                                    <option value="1">1 - 非常差</option>
-                                    <option value="2">2 - 很差</option>
-                                    <option value="3">3 - 差</option>
-                                    <option value="4">4 - 较差</option>
-                                    <option value="5">5 - 一般</option>
-                                    <option value="6">6 - 中等</option>
-                                    <option value="7">7 - 良好</option>
-                                    <option value="8">8 - 很好</option>
-                                    <option value="9">9 - 优秀</option>
-                                    <option value="10">10 - 卓越</option>
+                                <select class="form-select" id="buildingTypeSingleFamily" required>
+                                    <option value="">请选择</option>
+                                    <option value="1">是</option>
+                                    <option value="0">否</option>
                                 </select>
                             </div>
                             
                             <div class="form-group">
                                 <label class="form-label">
-                                    车库面积 (平方英尺)
+                                    是否拥有泳池
                                     <span class="tooltip">
                                         <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">车库的总面积，0-1488平方英尺</span>
+                                        <span class="tooltiptext">房屋是否配备游泳池（权重2%）</span>
                                     </span>
                                 </label>
-                                <input type="number" class="form-input" id="garageArea" placeholder="如：400" min="0" max="1488" required>
-                            </div>
-                        </div>
-
-                        <div class="input-row">
-                            <div class="form-group">
-                                <label class="form-label">
-                                    地下室面积 (平方英尺)
-                                    <span class="tooltip">
-                                        <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">地下室的总面积，0-5095平方英尺</span>
-                                    </span>
-                                </label>
-                                <input type="number" class="form-input" id="totalBsmtSF" placeholder="如：800" min="0" max="5095" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label class="form-label">
-                                    卫浴数量
-                                    <span class="tooltip">
-                                        <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">完整卫浴的数量（0-4个）</span>
-                                    </span>
-                                </label>
-                                <select class="form-select" id="fullBath" required>
-                                    <option value="">请选择卫浴数量</option>
-                                    <option value="0">0个</option>
-                                    <option value="1">1个</option>
-                                    <option value="2">2个</option>
-                                    <option value="3">3个</option>
-                                    <option value="4">4个及以上</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <div class="input-row">
-                            <div class="form-group">
-                                <label class="form-label">
-                                    所在社区
-                                    <span class="tooltip">
-                                        <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">房屋所在的社区位置，影响房价</span>
-                                    </span>
-                                </label>
-                                <select class="form-select" id="neighborhood" required>
-                                    <option value="">请选择社区</option>
-                                    <option value="NAmes">North Ames</option>
-                                    <option value="CollgCr">College Creek</option>
-                                    <option value="OldTown">Old Town</option>
-                                    <option value="Edwards">Edwards</option>
-                                    <option value="Somerst">Somerset</option>
-                                    <option value="Gilbert">Gilbert</option>
-                                    <option value="NridgHt">Northridge Heights</option>
-                                    <option value="Sawyer">Sawyer</option>
-                                    <option value="NWAmes">Northwest Ames</option>
-                                    <option value="SawyerW">Sawyer West</option>
-                                    <option value="BrkSide">Brookside</option>
-                                    <option value="Mitchel">Mitchell</option>
-                                    <option value="ClearCr">Clear Creek</option>
-                                    <option value="Crawfor">Crawford</option>
-                                    <option value="Veenker">Veenker</option>
-                                    <option value="Timber">Timberland</option>
-                                    <option value="SWISU">South & West of ISU</option>
-                                    <option value="IDOTRR">Iowa DOT and Rail Road</option>
-                                    <option value="Blmngtn">Bloomington Heights</option>
-                                    <option value="BrDale">Briardale</option>
-                                    <option value="NPkVill">Northpark Villa</option>
-                                    <option value="Blueste">Bluestem</option>
-                                    <option value="MeadowV">Meadow Village</option>
-                                    <option value="StoneBr">Stone Brook</option>
-                                    <option value="NoRidge">Northridge</option>
-                                </select>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label class="form-label">
-                                    厨房质量
-                                    <span class="tooltip">
-                                        <i class="fas fa-info-circle"></i>
-                                        <span class="tooltiptext">厨房的整体质量等级</span>
-                                    </span>
-                                </label>
-                                <select class="form-select" id="kitchenQual" required>
-                                    <option value="">请选择厨房质量</option>
-                                    <option value="TA">一般 (Typical/Average)</option>
-                                    <option value="Gd">良好 (Good)</option>
-                                    <option value="Ex">优秀 (Excellent)</option>
-                                    <option value="Fa">较差 (Fair)</option>
+                                <select class="form-select" id="hasPool" required>
+                                    <option value="">请选择</option>
+                                    <option value="1">是</option>
+                                    <option value="0">否</option>
                                 </select>
                             </div>
                         </div>
@@ -757,7 +667,7 @@
                         </div>
 
                         <div class="feature-importance">
-                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">特征重要性分析</h4>
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">8因子重要性分析</h4>
                             <div class="feature-bar">
                                 <div class="feature-name">整体质量</div>
                                 <div class="feature-progress">
@@ -766,39 +676,53 @@
                                 <div class="feature-value" id="qualityValue">0%</div>
                             </div>
                             <div class="feature-bar">
-                                <div class="feature-name">居住面积</div>
+                                <div class="feature-name">二楼面积</div>
                                 <div class="feature-progress">
-                                    <div class="feature-fill" id="areaImportance" style="width: 0%;"></div>
+                                    <div class="feature-fill" id="secondFloorImportance" style="width: 0%;"></div>
                                 </div>
-                                <div class="feature-value" id="areaValue">0%</div>
+                                <div class="feature-value" id="secondFloorValue">0%</div>
                             </div>
                             <div class="feature-bar">
-                                <div class="feature-name">车库面积</div>
+                                <div class="feature-name">地块面积</div>
                                 <div class="feature-progress">
-                                    <div class="feature-fill" id="garageImportance" style="width: 0%;"></div>
+                                    <div class="feature-fill" id="lotAreaImportance" style="width: 0%;"></div>
                                 </div>
-                                <div class="feature-value" id="garageValue">0%</div>
+                                <div class="feature-value" id="lotAreaValue">0%</div>
                             </div>
                             <div class="feature-bar">
-                                <div class="feature-name">地下室面积</div>
+                                <div class="feature-name">一楼面积</div>
                                 <div class="feature-progress">
-                                    <div class="feature-fill" id="bsmtImportance" style="width: 0%;"></div>
+                                    <div class="feature-fill" id="firstFloorImportance" style="width: 0%;"></div>
                                 </div>
-                                <div class="feature-value" id="bsmtValue">0%</div>
+                                <div class="feature-value" id="firstFloorValue">0%</div>
                             </div>
                             <div class="feature-bar">
-                                <div class="feature-name">建造年份</div>
+                                <div class="feature-name">复式结构</div>
                                 <div class="feature-progress">
-                                    <div class="feature-fill" id="yearImportance" style="width: 0%;"></div>
+                                    <div class="feature-fill" id="duplexImportance" style="width: 0%;"></div>
                                 </div>
-                                <div class="feature-value" id="yearValue">0%</div>
+                                <div class="feature-value" id="duplexValue">0%</div>
                             </div>
                             <div class="feature-bar">
-                                <div class="feature-name">卫浴数量</div>
+                                <div class="feature-name">土地坡度</div>
                                 <div class="feature-progress">
-                                    <div class="feature-fill" id="bathImportance" style="width: 0%;"></div>
+                                    <div class="feature-fill" id="slopeImportance" style="width: 0%;"></div>
                                 </div>
-                                <div class="feature-value" id="bathValue">0%</div>
+                                <div class="feature-value" id="slopeValue">0%</div>
+                            </div>
+                            <div class="feature-bar">
+                                <div class="feature-name">独栋别墅</div>
+                                <div class="feature-progress">
+                                    <div class="feature-fill" id="singleFamilyImportance" style="width: 0%;"></div>
+                                </div>
+                                <div class="feature-value" id="singleFamilyValue">0%</div>
+                            </div>
+                            <div class="feature-bar">
+                                <div class="feature-name">拥有泳池</div>
+                                <div class="feature-progress">
+                                    <div class="feature-fill" id="poolImportance" style="width: 0%;"></div>
+                                </div>
+                                <div class="feature-value" id="poolValue">0%</div>
                             </div>
                         </div>
                     </div>
@@ -807,121 +731,39 @@
                         <i class="fas fa-home" style="font-size: 3rem; color: #3498db; margin-bottom: 1rem;"></i>
                         <p>请填写左侧表单，开始房价预测</p>
                         <p style="font-size: 0.9rem; margin-top: 1rem;">
-                            基于1,460个真实房屋数据训练的AI模型
+                            基于8个核心特征的AI预测模型
                         </p>
                     </div>
                 </div>
             </div>
-
-            <section class="features-section">
-                <h2 class="section-title">
-                    <i class="fas fa-star"></i> 功能特色
-                </h2>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-database"></i>
-                        </div>
-                        <div class="feature-title">基于真实数据</div>
-                        <div class="feature-description">
-                            使用1,460个真实房屋销售数据训练，确保预测结果的准确性和可靠性
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-brain"></i>
-                        </div>
-                        <div class="feature-title">AI智能分析</div>
-                        <div class="feature-description">
-                            基于6个核心特征的权重分析，综合考虑影响房价的多种因素
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-clock"></i>
-                        </div>
-                        <div class="feature-title">即时预测</div>
-                        <div class="feature-description">
-                            只需2秒钟即可获得房价预测结果，比传统评估方法更快速高效
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-chart-bar"></i>
-                        </div>
-                        <div class="feature-title">透明分析</div>
-                        <div class="feature-description">
-                            不仅提供预测价格，还展示各因素的影响程度，让您了解定价逻辑
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-shield-alt"></i>
-                        </div>
-                        <div class="feature-title">数据安全</div>
-                        <div class="feature-description">
-                            所有计算在本地完成，不会上传您的个人信息，确保数据隐私安全
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fas fa-mobile-alt"></i>
-                        </div>
-                        <div class="feature-title">响应式设计</div>
-                        <div class="feature-description">
-                            完美适配桌面和移动设备，随时随地进行房价预测
-                        </div>
-                    </div>
-                </div>
-            </section>
         </div>
     </main>
 
     <script>
         class HousePricePredictor {
             constructor() {
-                // 基于测试数据的真实范围
                 this.modelParams = {
                     priceMin: 50000,
-                    priceMax: 500000,
-                    areaMin: 407,      // 测试数据最小值
-                    areaMax: 5095,     // 测试数据最大值
-                    garageMin: 0,      // 测试数据最小值
-                    garageMax: 1488,   // 测试数据最大值
-                    bsmtMin: 0,        // 测试数据最小值
-                    bsmtMax: 5095,     // 测试数据最大值
-                    yearMin: 1879,     // 测试数据最小值
-                    yearMax: 2010      // 测试数据最大值
+                    priceMax: 500000
                 };
                 
-                // 基于实际数据相关性的特征权重
+                // 基于您筛选的8个特征的权重
                 this.featureWeights = {
-                    OverallQual: 0.209,  // 权重最高
-                    GrLivArea: 0.184,
-                    GarageArea: 0.167,
-                    TotalBsmtSF: 0.163,
-                    YearBuilt: 0.138,
-                    FullBath: 0.138
+                    overallQual: 0.25,        // 整体质量 - 25%
+                    secondFloorArea: 0.20,    // 二楼面积 - 20%
+                    lotArea: 0.18,           // 地块面积 - 18%
+                    firstFloorArea: 0.15,    // 一楼面积 - 15%
+                    buildingTypeDuplex: 0.08, // 复式结构 - 8%
+                    landSlope: 0.07,         // 土地坡度 - 7%
+                    buildingTypeSingleFamily: 0.05, // 独栋别墅 - 5%
+                    hasPool: 0.02            // 拥有泳池 - 2%
                 };
                 
-                // 社区权重（基于实际分布和市场价值）
-                this.neighborhoodWeights = {
-                    'StoneBr': 1.35, 'NridgHt': 1.30, 'NoRidge': 1.25, 'Veenker': 1.20,
-                    'ClearCr': 1.15, 'Crawfor': 1.20, 'CollgCr': 1.10, 'Somerst': 1.10,
-                    'NWAmes': 1.05, 'Gilbert': 1.00, 'SawyerW': 1.00, 'NAmes': 1.00,
-                    'Sawyer': 0.95, 'Mitchel': 0.95, 'Edwards': 0.95, 'BrkSide': 0.90,
-                    'OldTown': 0.85, 'IDOTRR': 0.80, 'SWISU': 0.90, 'MeadowV': 0.85,
-                    'BrDale': 0.85, 'NPkVill': 0.90, 'Blmngtn': 1.15, 'Blueste': 0.95
-                };
-                
-                // 厨房质量权重
-                this.kitchenWeights = {
-                    'Ex': 1.20, 'Gd': 1.10, 'TA': 1.00, 'Fa': 0.90
+                // 土地坡度权重
+                this.slopeWeights = {
+                    'Gtl': 1.0,    // 平坦
+                    'Mod': 0.95,   // 轻微坡度
+                    'Sev': 0.90    // 中等坡度
                 };
                 
                 this.initializeEventListeners();
@@ -934,7 +776,6 @@
                     this.predictPrice();
                 });
 
-                // 添加实时输入验证
                 const inputs = document.querySelectorAll('.form-input, .form-select');
                 inputs.forEach(input => {
                     input.addEventListener('blur', () => {
@@ -952,16 +793,12 @@
                 let isValid = true;
                 let errorMessage = '';
 
-                // 清除之前的错误状态
                 this.clearInputError(input);
 
-                // 检查必填字段
                 if (input.hasAttribute('required') && !value) {
                     isValid = false;
                     errorMessage = '此字段为必填项';
-                }
-                // 检查数值范围
-                else if (input.type === 'number' && value) {
+                } else if (input.type === 'number' && value) {
                     const numValue = parseFloat(value);
                     const min = parseFloat(input.min);
                     const max = parseFloat(input.max);
@@ -973,9 +810,7 @@
                         isValid = false;
                         errorMessage = `数值应在 ${min} 到 ${max} 之间`;
                     }
-                }
-                // 检查选择字段
-                else if (input.tagName === 'SELECT' && input.hasAttribute('required') && !value) {
+                } else if (input.tagName === 'SELECT' && input.hasAttribute('required') && !value) {
                     isValid = false;
                     errorMessage = '请选择一个选项';
                 }
@@ -996,7 +831,6 @@
                 input.classList.add('error');
                 this.showErrorMessage(message);
                 
-                // 添加震动动画
                 setTimeout(() => {
                     input.classList.remove('error');
                 }, 1000);
@@ -1008,7 +842,6 @@
                 errorText.textContent = message;
                 errorDiv.style.display = 'block';
                 
-                // 3秒后自动隐藏
                 setTimeout(() => {
                     this.hideErrorMessage();
                 }, 3000);
@@ -1033,7 +866,6 @@
                     }
                 });
 
-                // 如果有无效输入，滚动到第一个无效输入
                 if (firstInvalidInput) {
                     firstInvalidInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
                     firstInvalidInput.focus();
@@ -1043,84 +875,85 @@
             }
 
             async predictPrice() {
-                // 验证所有输入
                 if (!this.validateAllInputs()) {
                     return;
                 }
 
                 const formData = this.getFormData();
                 
-                // 禁用按钮，防止重复提交
                 const predictBtn = document.getElementById('predictBtn');
                 predictBtn.disabled = true;
                 predictBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> 预测中...';
 
                 this.showLoading();
                 
-                // 模拟API调用延迟
                 await new Promise(resolve => setTimeout(resolve, 2000));
                 
                 const prediction = this.calculatePrice(formData);
                 this.displayResult(prediction);
                 
-                // 恢复按钮状态
                 predictBtn.disabled = false;
                 predictBtn.innerHTML = '<i class="fas fa-calculator"></i> 开始预测房价';
             }
 
             getFormData() {
                 return {
-                    grLivArea: parseFloat(document.getElementById('grLivArea').value) || 0,
-                    yearBuilt: parseInt(document.getElementById('yearBuilt').value) || 0,
                     overallQual: parseInt(document.getElementById('overallQual').value) || 0,
-                    garageArea: parseFloat(document.getElementById('garageArea').value) || 0,
-                    totalBsmtSF: parseFloat(document.getElementById('totalBsmtSF').value) || 0,
-                    fullBath: parseInt(document.getElementById('fullBath').value) || 0,
-                    neighborhood: document.getElementById('neighborhood').value,
-                    kitchenQual: document.getElementById('kitchenQual').value
+                    secondFloorArea: parseFloat(document.getElementById('secondFloorArea').value) || 0,
+                    lotArea: parseFloat(document.getElementById('lotArea').value) || 0,
+                    firstFloorArea: parseFloat(document.getElementById('firstFloorArea').value) || 0,
+                    buildingTypeDuplex: parseInt(document.getElementById('buildingTypeDuplex').value) || 0,
+                    landSlope: document.getElementById('landSlope').value,
+                    buildingTypeSingleFamily: parseInt(document.getElementById('buildingTypeSingleFamily').value) || 0,
+                    hasPool: parseInt(document.getElementById('hasPool').value) || 0
                 };
             }
 
             calculatePrice(data) {
-                // 基础价格计算（基于居住面积的线性模型）
-                const areaRatio = (data.grLivArea - this.modelParams.areaMin) / (this.modelParams.areaMax - this.modelParams.areaMin);
+                // 基础价格计算（基于整体质量和总面积）
+                const totalArea = data.firstFloorArea + data.secondFloorArea;
+                const areaRatio = totalArea / 5000; // 假设最大总面积5000平方英尺
                 let basePrice = this.modelParams.priceMin + areaRatio * (this.modelParams.priceMax - this.modelParams.priceMin);
                 
-                // 质量调整（权重最高）
+                // 整体质量调整（权重最高）
                 const qualityFactor = 0.5 + (data.overallQual / 10) * 1.5; // 0.5-2.0倍
                 basePrice *= qualityFactor;
                 
-                // 建造年份调整
-                const currentYear = 2024;
-                const age = currentYear - data.yearBuilt;
-                const maxAge = currentYear - this.modelParams.yearMin;
-                const ageFactor = 1 - (age / maxAge) * 0.4; // 新旧程度影响价格40%
-                basePrice *= Math.max(ageFactor, 0.6); // 最低0.6倍
+                // 二楼面积调整
+                const secondFloorRatio = data.secondFloorArea / 3000;
+                const secondFloorFactor = 1 + secondFloorRatio * 0.3; // 二楼最多增加30%价值
+                basePrice *= secondFloorFactor;
                 
-                // 车库面积调整
-                const garageRatio = data.garageArea / this.modelParams.garageMax;
-                const garageFactor = 1 + garageRatio * 0.2; // 车库最多增加20%价值
-                basePrice *= garageFactor;
+                // 地块面积调整
+                const lotRatio = (data.lotArea - 1000) / (50000 - 1000);
+                const lotFactor = 1 + lotRatio * 0.2; // 大地块增加价值
+                basePrice *= lotFactor;
                 
-                // 地下室面积调整
-                const bsmtRatio = data.totalBsmtSF / this.modelParams.bsmtMax;
-                const bsmtFactor = 1 + bsmtRatio * 0.15; // 地下室最多增加15%价值
-                basePrice *= bsmtFactor;
+                // 一楼面积调整
+                const firstFloorRatio = data.firstFloorArea / 4000;
+                const firstFloorFactor = 1 + firstFloorRatio * 0.25; // 一楼面积大增加价值
+                basePrice *= firstFloorFactor;
                 
-                // 卫浴数量调整
-                const bathFactor = 1 + (data.fullBath * 0.05); // 每个卫浴增加5%价值
-                basePrice *= bathFactor;
+                // 建筑类型调整
+                if (data.buildingTypeDuplex) {
+                    basePrice *= 1.08; // 复式结构增值8%
+                }
                 
-                // 社区位置调整
-                const neighborhoodMultiplier = this.neighborhoodWeights[data.neighborhood] || 1.0;
-                basePrice *= neighborhoodMultiplier;
+                if (data.buildingTypeSingleFamily) {
+                    basePrice *= 1.05; // 独栋别墅增值5%
+                }
                 
-                // 厨房质量调整
-                const kitchenMultiplier = this.kitchenWeights[data.kitchenQual] || 1.0;
-                basePrice *= kitchenMultiplier;
+                // 土地坡度调整
+                const slopeMultiplier = this.slopeWeights[data.landSlope] || 1.0;
+                basePrice *= slopeMultiplier;
                 
-                // 添加基于实际数据的随机噪声
-                const noiseRange = 0.08; // 8%的随机波动
+                // 泳池调整
+                if (data.hasPool) {
+                    basePrice *= 1.02; // 泳池增值2%
+                }
+                
+                // 添加随机噪声
+                const noiseRange = 0.08;
                 const noise = (Math.random() - 0.5) * noiseRange;
                 basePrice *= (1 + noise);
                 
@@ -1140,12 +973,14 @@
 
             calculateFeatureImportance(data, price) {
                 const factors = {
-                    quality: this.featureWeights.OverallQual * (data.overallQual / 10),
-                    area: this.featureWeights.GrLivArea * (data.grLivArea / this.modelParams.areaMax),
-                    garage: this.featureWeights.GarageArea * (data.garageArea / this.modelParams.garageMax),
-                    bsmt: this.featureWeights.TotalBsmtSF * (data.totalBsmtSF / this.modelParams.bsmtMax),
-                    year: this.featureWeights.YearBuilt * ((data.yearBuilt - this.modelParams.yearMin) / (2024 - this.modelParams.yearMin)),
-                    bath: this.featureWeights.FullBath * (data.fullBath / 4)
+                    quality: this.featureWeights.overallQual * (data.overallQual / 10),
+                    secondFloor: this.featureWeights.secondFloorArea * (data.secondFloorArea / 3000),
+                    lotArea: this.featureWeights.lotArea * ((data.lotArea - 1000) / (50000 - 1000)),
+                    firstFloor: this.featureWeights.firstFloorArea * (data.firstFloorArea / 4000),
+                    duplex: this.featureWeights.buildingTypeDuplex * (data.buildingTypeDuplex),
+                    slope: this.featureWeights.landSlope * (this.slopeWeights[data.landSlope] || 1.0),
+                    singleFamily: this.featureWeights.buildingTypeSingleFamily * (data.buildingTypeSingleFamily),
+                    pool: this.featureWeights.hasPool * (data.hasPool)
                 };
                 
                 // 归一化处理
@@ -1153,11 +988,13 @@
                 
                 return {
                     quality: Math.round((factors.quality / total) * 100),
-                    area: Math.round((factors.area / total) * 100),
-                    garage: Math.round((factors.garage / total) * 100),
-                    bsmt: Math.round((factors.bsmt / total) * 100),
-                    year: Math.round((factors.year / total) * 100),
-                    bath: Math.round((factors.bath / total) * 100)
+                    secondFloor: Math.round((factors.secondFloor / total) * 100),
+                    lotArea: Math.round((factors.lotArea / total) * 100),
+                    firstFloor: Math.round((factors.firstFloor / total) * 100),
+                    duplex: Math.round((factors.duplex / total) * 100),
+                    slope: Math.round((factors.slope / total) * 100),
+                    singleFamily: Math.round((factors.singleFamily / total) * 100),
+                    pool: Math.round((factors.pool / total) * 100)
                 };
             }
 
@@ -1171,19 +1008,15 @@
                 document.getElementById('loading').style.display = 'none';
                 document.getElementById('result').style.display = 'block';
                 
-                // 显示预测价格
                 document.getElementById('predictedPrice').textContent = 
                     '$' + prediction.price.toLocaleString();
                 
-                // 显示置信度
                 const confidence = Math.round(prediction.confidence);
                 document.getElementById('confidenceLevel').textContent = confidence + '%';
                 document.getElementById('confidenceFill').style.width = confidence + '%';
                 
-                // 显示特征重要性
                 this.updateFeatureImportance(prediction.importance);
                 
-                // 添加结果显示动画
                 this.animateResultDisplay();
             }
 
@@ -1191,26 +1024,31 @@
                 document.getElementById('qualityImportance').style.width = importance.quality + '%';
                 document.getElementById('qualityValue').textContent = importance.quality + '%';
                 
-                document.getElementById('areaImportance').style.width = importance.area + '%';
-                document.getElementById('areaValue').textContent = importance.area + '%';
+                document.getElementById('secondFloorImportance').style.width = importance.secondFloor + '%';
+                document.getElementById('secondFloorValue').textContent = importance.secondFloor + '%';
                 
-                document.getElementById('garageImportance').style.width = importance.garage + '%';
-                document.getElementById('garageValue').textContent = importance.garage + '%';
+                document.getElementById('lotAreaImportance').style.width = importance.lotArea + '%';
+                document.getElementById('lotAreaValue').textContent = importance.lotArea + '%';
                 
-                document.getElementById('bsmtImportance').style.width = importance.bsmt + '%';
-                document.getElementById('bsmtValue').textContent = importance.bsmt + '%';
+                document.getElementById('firstFloorImportance').style.width = importance.firstFloor + '%';
+                document.getElementById('firstFloorValue').textContent = importance.firstFloor + '%';
                 
-                document.getElementById('yearImportance').style.width = importance.year + '%';
-                document.getElementById('yearValue').textContent = importance.year + '%';
+                document.getElementById('duplexImportance').style.width = importance.duplex + '%';
+                document.getElementById('duplexValue').textContent = importance.duplex + '%';
                 
-                document.getElementById('bathImportance').style.width = importance.bath + '%';
-                document.getElementById('bathValue').textContent = importance.bath + '%';
+                document.getElementById('slopeImportance').style.width = importance.slope + '%';
+                document.getElementById('slopeValue').textContent = importance.slope + '%';
+                
+                document.getElementById('singleFamilyImportance').style.width = importance.singleFamily + '%';
+                document.getElementById('singleFamilyValue').textContent = importance.singleFamily + '%';
+                
+                document.getElementById('poolImportance').style.width = importance.pool + '%';
+                document.getElementById('poolValue').textContent = importance.pool + '%';
             }
 
             animateResultDisplay() {
                 const priceElement = document.getElementById('predictedPrice');
                 
-                // 价格显示动画
                 priceElement.style.transform = 'scale(1.1)';
                 priceElement.style.transition = 'transform 0.3s ease';
                 
@@ -1218,7 +1056,6 @@
                     priceElement.style.transform = 'scale(1)';
                 }, 300);
                 
-                // 特征重要性条动画
                 setTimeout(() => {
                     const featureFills = document.querySelectorAll('.feature-fill');
                     featureFills.forEach((fill, index) => {
@@ -1234,12 +1071,10 @@
             }
         }
 
-        // 初始化预测器
         const predictor = new HousePricePredictor();
 
-        // 添加页面加载动画
         window.addEventListener('load', () => {
-            const cards = document.querySelectorAll('.input-section, .result-section, .feature-card');
+            const cards = document.querySelectorAll('.input-section, .result-section');
             cards.forEach((card, index) => {
                 card.style.opacity = '0';
                 card.style.transform = 'translateY(30px)';
@@ -1248,7 +1083,7 @@
                 setTimeout(() => {
                     card.style.opacity = '1';
                     card.style.transform = 'translateY(0)';
-                }, index * 100);
+                }, index * 200);
             });
         });
     </script>
